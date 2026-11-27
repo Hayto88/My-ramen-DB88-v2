@@ -2039,8 +2039,7 @@
             return [
                 ...new Set(
                     String(raw)
-                        .split(/[、,，・／/＋+
-|｜]+/)
+                        .split(/[、,，・／/＋+\n|｜]+/)
                         .map((s) => s.replace(/^[・\-\*]\s*/, '').trim())
                         .filter(Boolean)
                 )
