@@ -4649,9 +4649,6 @@
                     return;
                 }
                 const modalEl = e.target.closest('[data-db88-modal="1"]');
-                if (modalEl && e.target === modalEl) {
-                    closeModalById(modalEl.id);
-                }
             });
 
             document.addEventListener('keydown', (e) => {
